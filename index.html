@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AssistantLaverie - Assistant vocal pour laveries</title>
+    <meta
+      name="description"
+      content="Assistant vocal disponible 24h/24 pour aider les clients de laveries en cas de problème machine, paiement ou accès."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#accueil" aria-label="AssistantLaverie accueil">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="img" focusable="false">
+            <rect x="6" y="6" width="52" height="52" rx="16"></rect>
+            <circle cx="32" cy="33" r="12"></circle>
+            <circle cx="32" cy="33" r="5"></circle>
+            <path d="M21 18c2.5-2.3 5.6-3.6 9-3.9"></path>
+            <path d="M43 18c-2.5-2.3-5.6-3.6-9-3.9"></path>
+            <path d="M45.5 44.5c-2.4 2.5-5.2 4.1-8.5 4.8"></path>
+          </svg>
+        </span>
+        <span>AssistantLaverie</span>
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#solution">Solution</a>
+        <a href="#fonctionnement">Fonctionnement</a>
+        <a href="#offre">Offre</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="header-cta" href="#contact">Demander une démo</a>
+    </header>
+
+    <main>
+      <section class="hero" id="accueil" aria-label="Présentation">
+        <img
+          class="hero-image"
+          src="assets/laverie-assistant-vocal.png"
+          alt="Laverie moderne équipée d'une assistance vocale"
+        />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Assistant vocal pour laveries automatiques</p>
+          <h1>Chaque appel client est pris en charge, sans que vous ayez à répondre au téléphone.</h1>
+          <p class="hero-copy">
+            Une ligne vocale intelligente répond aux appels, diagnostique les problèmes courants
+            et transfère l'appel à un de nos opérateurs uniquement pour les situations plus complexes.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#contact">Planifier un essai</a>
+            <a class="secondary-btn" href="#fonctionnement">Voir le parcours</a>
+          </div>
+          <dl class="hero-stats" aria-label="Indicateurs clés">
+            <div>
+              <dt>24h/24</dt>
+              <dd>Réponse client</dd>
+            </div>
+            <div>
+              <dt>100%</dt>
+              <dd>Appels pris en charge</dd>
+            </div>
+            <div>
+              <dt>2 min</dt>
+              <dd>Diagnostic moyen</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section intro" id="solution">
+        <div class="section-heading">
+          <p class="eyebrow">Pour les incidents du quotidien</p>
+          <h2>Un support fiable, clair et toujours joignable.</h2>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit-card">
+            <span class="icon">☎</span>
+            <h3>Répond à tous les appels clients</h3>
+            <p>
+              L'assistant vocal IA répond aux appels urgents ou non urgents et prend en charge les
+              demandes du quotidien : machine qui ne se lance pas, mauvaise machine lancée, lessive
+              qui n'est pas tombée ou question liée à votre FAQ.
+            </p>
+          </article>
+          <article class="benefit-card">
+            <span class="icon">✓</span>
+            <h3>Résout les cas simples pas à pas</h3>
+            <p>
+              Il guide le client étape par étape pour résoudre les incidents simples, qui
+              représentent environ 80% des appels, en appliquant vos consignes et vos réponses types.
+            </p>
+          </article>
+          <article class="benefit-card">
+            <span class="icon">↗</span>
+            <h3>Transfère vers un agent humain si nécessaire</h3>
+            <p>
+              Si aucune solution n'est trouvée ou en cas d'urgence, l'appel est transféré à un agent
+              humain pour une prise en charge immédiate.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="workflow" id="fonctionnement">
+        <div class="workflow-inner">
+          <div class="section-heading">
+            <p class="eyebrow">Parcours d'appel</p>
+            <h2>De l'appel client à votre tableau de suivi.</h2>
+          </div>
+          <ol class="steps">
+            <li>
+              <span>01</span>
+              <div>
+                <h3>Le client appelle le numéro affiché dans la laverie.</h3>
+                <p>La voix accueille, identifie la laverie et récupère le contexte du problème.</p>
+              </div>
+            </li>
+            <li>
+              <span>02</span>
+              <div>
+                <h3>L'assistant applique votre scénario de dépannage.</h3>
+                <p>Chaque réponse est adaptée au type de machine, au moyen de paiement et à vos règles.</p>
+              </div>
+            </li>
+            <li>
+              <span>03</span>
+              <div>
+                <h3>Vous recevez uniquement ce qui compte.</h3>
+                <p>Résumé de l'incident envoyé par Whatsapp et conversation enregistrée.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section operations">
+        <div class="ops-copy">
+          <p class="eyebrow">Pensé pour l'exploitation</p>
+          <h2>Moins de stress, plus de traçabilité.</h2>
+          <p>
+            AssistantLaverie répond à tous les appels et vous offre la tranquillité au quotidien. Vous
+            gardez la main sur les décisions importantes via des comptes rendus d'alerte post appels.
+          </p>
+        </div>
+        <div class="ops-panel" aria-label="Aperçu du suivi">
+          <div class="panel-top">
+            <span>Incidents aujourd'hui</span>
+            <strong>12</strong>
+          </div>
+          <div class="ticket high">
+            <span>Machine 7</span>
+            <strong>La machine ne se lance pas</strong>
+            <small>Client guidé, la porte n'était pas correctement fermée</small>
+          </div>
+          <div class="ticket">
+            <span>Machine 12</span>
+            <strong>Paiement confirmé mais cycle non lancé</strong>
+            <small>La machine est lancée à distance automatiquement</small>
+          </div>
+          <div class="ticket resolved">
+            <span>Lessive</span>
+            <strong>Le client a payé une lessive mais elle n'est pas tombée</strong>
+            <small>L'assistant propose au client de le rembourser</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="section offer" id="offre">
+        <div class="section-heading">
+          <p class="eyebrow">Déploiement simple</p>
+          <h2>Une solution adaptée à votre réseau de laveries.</h2>
+        </div>
+        <div class="offer-grid">
+          <div class="offer-item">
+            <h3>Configuration métier</h3>
+            <p>Scénarios par site, horaires, numéros d'urgence, consignes de remboursement et seuils d'escalade.</p>
+          </div>
+          <div class="offer-item">
+            <h3>Numéro dédié ou redirection</h3>
+            <p>Affichez un numéro unique en laverie ou redirigez vos appels existants vers l'assistant.</p>
+          </div>
+          <div class="offer-item">
+            <h3>Compte rendu automatique</h3>
+            <p>Chaque échange est résumé pour vous aider à suivre les incidents récurrents et les machines sensibles.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div>
+          <p class="eyebrow">Démo personnalisée</p>
+          <h2>Voyons comment l'assistant répondrait aux appels de vos clients.</h2>
+          <p>
+            Décrivez votre laverie, vos machines et les problèmes les plus fréquents. Nous préparons
+            un scénario vocal réaliste pour votre activité.
+          </p>
+        </div>
+        <form
+          class="contact-form"
+          data-formspree-endpoint="https://formspree.io/f/xqejlzge"
+        >
+          <label>
+            Nom
+            <input type="text" name="name" placeholder="Votre nom" required />
+          </label>
+          <label>
+            E-mail
+            <input type="email" name="email" placeholder="vous@exemple.fr" required />
+          </label>
+          <label>
+            Nombre de laveries
+            <select name="sites">
+              <option>1 laverie</option>
+              <option>2 à 5 laveries</option>
+              <option>6 laveries ou plus</option>
+            </select>
+          </label>
+          <label>
+            Problème le plus fréquent
+            <textarea
+              name="message"
+              rows="4"
+              placeholder="Machine bloquée, problème de paiement, accès, remboursement..."
+              required
+            ></textarea>
+          </label>
+          <input type="hidden" name="_subject" value="Demande de contact AssistantLaverie" />
+          <button type="submit">Être recontacté</button>
+          <p class="form-note" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>AssistantLaverie</span>
+      <span>Assistant vocal pour laveries automatiques</span>
+    </footer>
+
+    <script src="script.js?v=3"></script>
+  </body>
+</html>
